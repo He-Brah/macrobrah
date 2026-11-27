@@ -111,6 +111,7 @@ h3 { font: 600 18px/1.35 var(--sans); margin: 22px 0 4px; }
 @media (prefers-reduced-motion: reduce) { .home .icon.breath { animation: none; } }
 .home p { margin: 8px auto; max-width: 460px; color: var(--ink-secondary); }
 .home .tagline { color: var(--ink); font-size: 19px; }
+.home .availability { color: var(--ink); font-size: 13px; font-weight: 600; letter-spacing: 1.4px; text-transform: uppercase; margin-top: 18px; }
 .home .links { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 
 .home .links a {
